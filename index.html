@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registry</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="shortcut icon" href="student-male-skin-type-1-removebg-preview.png" type="image/x-icon">
+</head>
+<body>
+    <div class="cover" id="cover"></div>
+    <div class="container">
+    <h2 style="font-weight: 600;">Student Registry</h2><br>
+    <p>Manage and track academic records</p><br>
+    <button type="button" id="new_student"><span style="font-size: 20px;">+</span> Add New Student</button><br>
+    <table id="table">
+        <tr id="heading">
+        <td>STUDENT NAME</td>
+        <td>CLASS</td>
+        <td>COMBINATION</td>
+        </tr>
+    </table>
+    </div>
+    <form><br>
+        <h2>Record Student</h2>
+        <br>
+        <label class="custom-field">
+        <input type="text" id="full_names" required>
+        <span class="placeholder">Full Names</span>
+        </label>
+        <label class="custom-field">
+        <input type="text" id="class" required>
+        <span class="placeholder">Class</span>
+        </label>
+        <label class="custom-field">
+        <input type="text" id="combination" required>
+        <span class="placeholder">Combination</span>
+        </label><br>
+        <div class="buttons" style="display: flex;gap: 20px;">
+        <button type="submit" id="save">Save Record</button>
+        <button style="background: rgb(177, 2, 2);" type="button" id="cancel">Cancel</button></div>
+    </form><br>
+    <p style="font-style: italic; font-weight: 600;">👌Created and Designed by Djibril💕</p>
+</body>
+</html>
